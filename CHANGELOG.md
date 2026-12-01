@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 — 2026-12-01
+
+- Bundle the Veo product icon and refresh the version and installation guidance.
+
 ## 0.1.1 — 2026-10-19
 
 - Service-first discovery and exact Ace Registry/source identity.
