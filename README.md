@@ -18,7 +18,7 @@ These nodes cover all **five model IDs** and seven tool definitions in the curre
 
 ## Current version and install source
 
-This source version is **0.1.3**. Download its standalone ZIP from [GitHub Releases](https://github.com/AceDataCloud/VeoComfyUI/releases). On 2026-12-01, ComfyUI 0.46.0 and Manager 4.5 installed Registry default **0.1.2**. Check the [live Registry listing](https://registry.comfy.org/nodes/veo) for current releases.
+This source version is **0.1.4**. Download its standalone ZIP from [GitHub Releases](https://github.com/AceDataCloud/VeoComfyUI/releases). On 2026-12-01, ComfyUI 0.46.0 and Manager 4.5 installed Registry default **0.1.2**. Check the [live Registry listing](https://registry.comfy.org/nodes/veo) for current releases.
 
 To install the GitHub ZIP, stop ComfyUI and back up any existing node directory. Extract the ZIP contents into `ComfyUI/custom_nodes/veo/` without adding an extra nested directory, run `python -m pip install -r requirements.txt` there, then restart and refresh. Keep the API Token in the actual launch-process environment. A GitHub ZIP install is separate from a verified Registry/Manager stable installation.
 
